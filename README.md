@@ -1,4 +1,4 @@
-# 🎶 [Universo Djavan]
+# 🎶 Universo Djavan
 
 > Aplicação web desenvolvida para celebrar a obra, a história e a discografia do cantor e compositor brasileiro Djavan.
 
@@ -25,4 +25,4 @@ Na página, é possível explorar:
 
 ## 👨‍💻 Autor
 
-Feito por **[André Luíz Damasceno Moreno, Informática 1]** 
+Feito por **André Luíz Damasceno Moreno, Informática 1** 
