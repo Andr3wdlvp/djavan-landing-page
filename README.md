@@ -1,40 +1,28 @@
-# 🎶 [Nome do Seu Projeto, ex: Universo Djavan]
+# 🎶 [Universo Djavan]
 
-> Aplicação web dedicada à obra, discografia e trajetória do cantor e compositor brasileiro Djavan.
-
----
-
-## 📸 Preview
-
-![Preview do Projeto](./caminho-para-sua-imagem.png)
-*(Dica: tire um print da tela do seu site, salve na pasta do projeto e coloque o caminho aqui)*
+> Aplicação web desenvolvida para celebrar a obra, a história e a discografia do cantor e compositor brasileiro Djavan.
 
 ---
 
-## ✨ Funcionalidades
+## 💡 Sobre o Projeto
 
-- **Biografia:** Linha do tempo com os principais marcos da carreira do artista.
-- **Discografia:** Galeria com álbuns, capas e faixas de destaque.
-- **Player / Trechos:** Links ou reprodução de músicas icônicas como *Flor de Lis*, *Oceano* e *Samurai*.
-- **Design Responsivo:** Adaptado para funcionar bem tanto no computador quanto no celular.
+Este projeto foi criado com o objetivo de praticar desenvolvimento web e apresentar de forma interativa e visual a trajetória de um dos maiores ícones da MPB. 
 
-*(Sinta-se à vontade para apagar ou adicionar itens conforme o que você construiu)*
+Na página, é possível explorar:
+- **História e Carreira:** Principais marcos da vida do artista.
+- **Discografia:** Destaques dos álbuns e sucessos clássicos.
+- **Experiência Visual:** Layout pensado para refletir a identidade musical do cantor.
 
 ---
 
 ## 🛠️ Tecnologias Utilizadas
 
-Este projeto foi desenvolvido com as seguintes tecnologias:
-
-- **HTML5**
-- **CSS3**
-- **JavaScript**
-*(Adicione aqui se usou React, Tailwind, Bootstrap, etc.)*
+- **HTML5** — Estruturação semântica do conteúdo
+- **CSS3** — Estilização, layout e responsividade
+- **JavaScript** — Interatividade na página
 
 ---
 
-## 🚀 Como rodar o projeto na sua máquina
+## 👨‍💻 Autor
 
-1. **Clone este repositório:**
-   ```bash
-   git clone [https://github.com/](https://github.com/)[seu-usuario]/[nome-do-repositorio].git
+Feito por **[André Luíz Damasceno Moreno, Informática 1]** 
