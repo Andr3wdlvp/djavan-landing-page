@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Djavan: artista, compositor e músico brasileiro.">
+    <title>Djavan | Artista, Compositor e Músico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <!-- Animações de fundo --> 
+        <canvas id="canvas-musica"></canvas>
+        <a href="#inicio" class="logo">Art<span>Saber</span></a>
+        <nav aria-label="Navegação principal">
+            <ul class="navegacao-primaria">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#obras">Obras</a></li>
+                <li><a href="#curiosidades">Curiosidades</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Início -->
+        <section id="inicio" class="section-div" aria-labelledby="titulo-principal">
+            <div class="apresentacao-conteudo">
+                <p class="saudacao">Conheça o universo de Djavan!</p>
+                <h1 id="titulo-principal" class="digitando">Artista, Compositor e Músico.</h1>
+                <figure class="citacao-destaque">
+                    <blockquote>
+                        <p>"A vida é tipo acorde em sétima aumentada: no começo parece meio esquisito, mas quando resolve, dá um brilho danado."</p>
+                    </blockquote>
+                </figure>
+                <p>
+                    Eu nunca fui de querer fazer música igual à de ninguém. Sempre curti brincar com a harmonia,
+                    dar umas dobradas inesperadas no caminho, mas sem deixar a melodia ficar difícil de abraçar.
+                    Quero que a pessoa ouça e sinta alguma coisa. Às vezes um dengo, às vezes uma saudade, às vezes
+                    só vontade de balançar o corpo.
+                </p>
+                <a href="playlist-djavan.pdf" class="btn-download" download>Download playlist</a>
+            </div>
+            <div class="apresentacao-imagem">
+                <img src="images/djavan1.jpg" alt="Djavan em pose" loading="lazy">
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section id="sobre" class="section-div sobre-section" aria-labelledby="titulo-sobre">
+            <div class="sobre-conteudo">
+                <p class="subtitulo-secao">Trajetória e Essência</p>
+                <h2 id="titulo-sobre">A Música como Paisagem</h2>
+                
+                <!-- Container Flexbox que coloca o texto e a imagem lado a lado -->
+                <div class="sobre-grid">
+                    <div class="sobre-texto">
+                        <p>
+                            Nascido em Maceió, Alagoas, Djavan Caetano Viana transformou as sonoridades do nordeste brasileiro em uma linguagem universal. 
+                            Sua primeira grande referência musical veio de sua mãe, Dona Virgínia, lavadeira, cujos cantos intuitivos à beira do rio encantaram sua infância.
+                        </p>
+                        <p>
+                            Sua obra é marcada por uma assinatura inconfundível que une o samba, o jazz, o pop e a MPB tradicional com 
+                            harmonias complexas, construindo uma carreira baseada na autonomia criativa e na liberdade artística.
+                        </p>
+                    </div>
+                    
+                    <!-- Imagem adicionada ao lado do texto -->
+                    <div class="sobre-imagem">
+                        <img src="images/Djavan2.jpg" alt="Djavan tocando violão com expressão inspirada" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="sobre-detalhes">
+                    <div class="detalhe-item">
+                        <span class="detalhe-numero">+50 de Anos</span>
+                        <span class="detalhe-texto">em carreira</span>
+                    </div>
+                    <div class="detalhe-item">
+                        <span class="detalhe-numero">Ícones</span>
+                        <span class="detalhe-texto">da MPB</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Obras (Discografia) -->
+        <section id="obras" class="obras-section" aria-labelledby="titulo-obras">
+            <div class="obras-cabecalho">
+                <p class="subtitulo-secao">Discografia e Legado</p>
+                <h2 id="titulo-obras">Obras Primas</h2>
+                <p class="obras-descricao">Álbuns marcantes que redefiniram as harmonias da música popular brasileira.</p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <article class="card-obra">
+                    <div class="card-imagem">
+                        <img src="images/alumbramento.jpg" alt="Capa do álbum Alumbramento de Djavan" loading="lazy">
+                    </div>
+                    <div class="card-conteudo">
+                        <span class="ano-album">1980</span>
+                        <h3>Alumbramento</h3>
+                        <p>Um marco que consolidou sua genialidade harmônica com clássicos inesquecíveis.</p>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="card-obra">
+                    <div class="card-imagem">
+                        <img src="images/luz.jpg" alt="Capa do álbum Luz de Djavan" loading="lazy">
+                    </div>
+                    <div class="card-conteudo">
+                        <span class="ano-album">1982</span>
+                        <h3>Luz</h3>
+                        <p>Contém sucessos eternos como "Samurai", que conta com o icônico solo de gaita gravado por Stevie Wonder.</p>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="card-obra">
+                    <div class="card-imagem">
+                        <img src="images/estreia.jpg" alt="Capa do álbum de estreia de Djavan" loading="lazy">
+                    </div>
+                    <div class="card-conteudo">
+                        <span class="ano-album">1976</span>
+                        <h3>Djavan</h3>
+                        <p>O álbum de estreia que apresentou ao Brasil a obra-prima "Flor de Lis".</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção Curiosidades -->
+        <section id="curiosidades" class="obras-section curiosidades-section" aria-labelledby="titulo-curiosidades">
+            <div class="obras-cabecalho">
+                <p class="subtitulo-secao">Bastidores e Fatos</p>
+                <h2 id="titulo-curiosidades">Curiosidades</h2>
+                <p class="obras-descricao">Histórias pouco conhecidas, reviravoltas e marcos da trajetória de Djavan.</p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Curiosidade 1 -->
+                <article class="card-obra">
+                    <div class="card-conteudo">
+                        <span class="ano-album">História e Origens</span>
+                        <h3>Quase jogador de futebol</h3>
+                        <p>Antes da música, atuou como meio-campista nas categorias de base do CSA, em Alagoas. Trocou os gramados pelo violão por volta dos 16 anos.</p>
+                    </div>
+                </article>
+
+                <!-- Curiosidade 2 -->
+                <article class="card-obra">
+                    <div class="card-conteudo">
+                        <span class="ano-album">Juventude em Maceió</span>
+                        <h3>A banda LSD</h3>
+                        <p>Montou um conjunto de baile chamado LSD — sigla para <em>Luz, Som, Dimensão</em> — focado em tocar sucessos dos Beatles e música pop da época.</p>
+                    </div>
+                </article>
+
+                <!-- Curiosidade 3 -->
+                <article class="card-obra">
+                    <div class="card-conteudo">
+                        <span class="ano-album">Identidade</span>
+                        <h3>Nome de batismo</h3>
+                        <p>"Djavan" não é pseudônimo. É seu nome de registro real (Djavan Caetano Viana), escolhido por sua mãe, Dona Virgínia, por soar forte e único.</p>
+                    </div>
+                </article>
+
+                <!-- Curiosidade 4 -->
+                <article class="card-obra">
+                    <div class="card-conteudo">
+                        <span class="ano-album">Início da Carreira</span>
+                        <h3>Sucesso nas novelas</h3>
+                        <p>Sua voz ficou famosa antes de seu rosto ao gravar trilhas da TV Globo, como "Alegre Menina" para a novela <em>Gabriela</em>, descoberto por João Araújo.</p>
+                    </div>
+                </article>
+
+                <!-- Curiosidade 5 -->
+                <article class="card-obra">
+                    <div class="card-conteudo">
+                        <span class="ano-album">1984</span>
+                        <h3>Recorde no rádio</h3>
+                        <p>Gravada em Los Angeles, a faixa-título do álbum <em>Lilás</em> bateu recorde histórico ao ser tocada mais de 1.300 vezes nas rádios apenas no dia de estreia.</p>
+                    </div>
+                </article>
+
+                <!-- Curiosidade 6 -->
+                <article class="card-obra">
+                    <div class="card-conteudo">
+                        <span class="ano-album">Fatos Aleatórios</span>
+                        <h3>Atuação no cinema e legado</h3>
+                        <p>Protagonizou o filme <em>Para Viver um Grande Amor</em> (1983) ao lado de Patrícia Pillar, recusou verbas públicas da Lei Rouanet e passou o dom musical aos filhos Max Viana e Flávia Virgínia.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer-portfolio">
+        <div class="footer-container">
+            <a href="#inicio" class="logo">Art<span>Saber</span></a>
+            <p class="footer-texto">Celebrando a poesia, a harmonia e o legado da música popular brasileira.</p>
+            <ul class="footer-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#obras">Obras</a></li>
+                <li><a href="#curiosidades">Curiosidades</a></li>
+            </ul>
+            <p class="footer-copyright">&copy; 2026 Portfólio Artístico. Feito com admiração à obra de Djavan.</p>
+            <p class="footer-copyright">Desenvolvido por André Luiz</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
